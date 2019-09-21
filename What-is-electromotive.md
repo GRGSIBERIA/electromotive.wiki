@@ -18,6 +18,18 @@ When a magnetic material passes through the magnetic field, an electromotive for
 
 The meaning of the given formula is that the electromotive force can be obtained when the interlinkage magnetic field changes the time increment.
 
+## What is electromotive useful for?
+
+Our research purpose is to investigate the acoustic characteristics of rhodes pianos and electric guitars.
+We have developed this program to simulate a magnetic pickup.
+
+Many solutions have been published that can calculate induced electromotive force.
+Our solution uses the finite element analysis to calculate the induced electromotive force of the solenoid coil.
+
+This calculation method is unique.
+Our method calculates the interlinkage magnetic field directly.
+Our method is characterized by being able to calculate faster than usual.
+
 ## How to use electromotive?
 
 System requirements.
@@ -30,3 +42,17 @@ And, using system.
 And, you are CAE engineer, requirement.
 
 "electromotive" is command line tools. It can output CSV and WAV.
+
+### Inputs
+
+* Configuration JSON File
+* Abaqus .inp file
+* Abaqus .rpt file
+* ("electromotive" converts .rpt to original binary file)
+
+### Outputs
+
+Calculate the induced electromotive force of each coil.
+
+* .csv file
+* .wav file
