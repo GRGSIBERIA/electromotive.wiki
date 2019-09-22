@@ -39,9 +39,15 @@ System requirements.
 And, using system.
 * Abaqus 2016 <=
 
-And, you are CAE engineer, requirement.
+And, you are CAE engineer (optional).
 
 "electromotive" is command line tools. It can output CSV and WAV.
+
+```
+python electromotive.py [options] [config json file]
+```
+
+See help `python electromotive.py -h`.
 
 ### Inputs
 
