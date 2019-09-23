@@ -14,20 +14,22 @@ When a magnetic material passes through the magnetic field, an electromotive for
 <img src="https://latex.codecogs.com/gif.latex?V" /> is the induced electromotive.
 <img src="https://latex.codecogs.com/gif.latex?N" /> is the number of coil turns.
 <img src="https://latex.codecogs.com/gif.latex?dt" /> is the time increment.
-<img src="https://latex.codecogs.com/gif.latex?d\Phi" /> is the magnetic flux of the interlinkage on the coil.
+<img src="https://latex.codecogs.com/gif.latex?d\Phi" /> is the magnetic flux of the inter-linkage on the coil.
 
-The meaning of the given formula is that the electromotive force can be obtained when the interlinkage magnetic field changes the time increment.
+The meaning of the given formula is that the electromotive force can be obtained when the inter-linkage magnetic field changes the time increment.
 
 ## What is electromotive useful for?
 
 Our research purpose is to investigate the acoustic characteristics of rhodes pianos and electric guitars.
 We have developed this program to simulate a magnetic pickup.
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Gx9OkBIjx-E/0.jpg)](http://www.youtube.com/watch?v=Gx9OkBIjx-E)
+
 Many solutions have been published that can calculate induced electromotive force.
 Our solution uses the finite element analysis to calculate the induced electromotive force of the solenoid coil.
 
 This calculation method is unique.
-Our method calculates the interlinkage magnetic field directly.
+Our method calculates the inter-linkage magnetic field directly.
 Our method is characterized by being able to calculate faster than usual.
 
 ## How to use electromotive?
